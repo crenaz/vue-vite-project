@@ -46,7 +46,7 @@
       "@vitest/mocker": "^4.1.11",
       "body-parser": "^2.3.0",
       "browserslist": "^4.28.7",
-      "cross-spawn": "^7.0.6",
+      "cross-spawn": "^7.1.1",
       "devalue": "^5.8.1",
       "diff": "^8.0.4",
       "esbuild": "^0.28.2",
@@ -56,7 +56,7 @@
       "immutable": "^5.1.8",
       "js-yaml": "^4.3.1",
       "micromatch": "^4.0.8",
-      "minimatch": "^11.0.1",
+      "minimatch": "^11.0.25",
       "nanoid": "^3.3.18",
       "picomatch": "^4.0.4",
       "postcss": "^8.5.28",
@@ -71,7 +71,9 @@
       "uuid": "^11.1.0",
       "vitest": "^4.1.11",
       "ws": "^8.21.0",
-      "yaml": "^2.8.3"
+      "yaml": "^2.8.3",
+      "axios": "^1.22.0",
+      "glob": "^14.0.6"
     }
   },
   "packageManager": "pnpm@9.15.4+sha512.b2dc20e2fc72b3e18848459b37359a32064663e5627a51e4c74b2c29dd8e8e0491483c3abb40789cfd578bf362fb6ba8261b05f0387d76792ed6e23ea3b1b6a0"
